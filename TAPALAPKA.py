@@ -128,8 +128,10 @@ def analyse_and_save():
 
     print(f"\nРезультаты сохранены в {OUTPUT_FILE}")
 
-
-if __name__ == "__main__":
+def main():
     print(" ЗАПУСК КРАУЛЕРА \n")
     crawl(START_URL, MAX_DEPTH)
     analyse_and_save()
+
+if __name__ == "__main__":
+    main()
